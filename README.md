@@ -12,25 +12,25 @@ My main focus is building Discord bots with **Node.js** and **Discord.js**. I al
 
 ## Skills and technologies
 
-### Programming languages
+### Programming languages and web
 
-| JavaScript | Python |
-| --- | --- |
-| HTML | CSS |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,py,html,css&theme=dark" alt="JavaScript, Python, HTML and CSS" />
+</p>
 
-### Frameworks and platforms
+### Backend and systems
 
-| Node.js | Discord.js |
-| --- | --- |
-| Linux | Shell / Bash |
-| SSH | Termux |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,discord,linux,bash&theme=dark" alt="Node.js, Discord, Linux and Bash" />
+</p>
 
 ### Databases and development tools
 
-| SQLite | Microsoft Access |
-| --- | --- |
-| Git | GitHub |
-| VS Code | |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode&theme=dark" alt="SQLite, Git, GitHub and Visual Studio Code" />
+</p>
+
+**Additional tools:** SSH, Termux and Microsoft Access.
 
 ## Projects
 
