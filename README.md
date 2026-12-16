@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="180" src="https://i.imgflip.com/65efzo.gif" alt="Welcome animation" />
+  <img width="100%" src="./assets/mendes0x-banner.svg" alt="Mendes0x — Discord bots, JavaScript and Linux" />
 </div>
 
 <h1 align="center">Mendes0x</h1>
