@@ -5,53 +5,57 @@
 <h1 align="center">Mendes0x</h1>
 
 <p align="center">
-  Developer in training • Discord bots • Linux • Web development
+  Developer focused on Discord bots, JavaScript, Linux, and web development.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mendes0x">GitHub</a>
+  ·
+  <a href="https://github.com/Mendes0x/My-portfolio">Portfolio</a>
 </p>
 
 ---
 
 ### About me
 
-I'm a developer in training interested in programming, automation, infrastructure, and technology. I enjoy learning by building personal projects, experimenting with tools, and understanding how systems work behind the scenes.
+I'm a developer in progress with an interest in software development, automation, Linux systems, and networking. I learn by building projects, experimenting with tools, and solving practical problems.
 
-My current focus is developing Discord bots with JavaScript and Node.js, alongside web projects and hands-on experience with Linux environments.
+My main focus is building Discord bots with **JavaScript**, **Node.js**, and **Discord.js**. I also work with web fundamentals and explore Linux servers, command-line tools, and hosting environments.
 
 ### Technologies & tools
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,python,sqlite,linux,bash,git,github,vscode" alt="JavaScript, Node.js, HTML, CSS, Python, SQLite, Linux, Bash, Git, GitHub, and VS Code" />
+</p>
 
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,python,linux,bash,git,github,vscode" alt="JavaScript, Node.js, HTML, CSS, Python, Linux, Bash, Git, GitHub, and VS Code" />
+### What I work with
 
-</div>
-
-### What I do
-
-- Develop and maintain Discord bots using **Discord.js** and **Node.js**.
-- Build websites and interfaces with **HTML** and **CSS**.
-- Program with **JavaScript** and **Python**.
-- Automate tasks and write scripts with **Shell/Bash**.
-- Work with **Linux**, terminals, **SSH**, and command-line tools.
-- Set up and perform basic administration of servers and hosting environments.
-- Study networking, programming logic, and databases.
+- **Discord development:** building and maintaining bots with Discord.js and Node.js.
+- **Web development:** creating websites and interfaces with HTML and CSS.
+- **Programming:** writing code with JavaScript and Python.
+- **Automation:** creating scripts and automating tasks with Shell/Bash.
+- **Linux & servers:** using Linux environments, terminal tools, SSH, and hosting panels.
+- **Networking:** studying network fundamentals and server infrastructure.
+- **Databases:** working with SQLite and learning database concepts.
 
 ### Projects
 
-- **Elaria** — a Discord bot built with Discord.js, featuring commands, community systems, interactive features, and integrations with external services.
-- **My Portfolio** — a place to showcase my projects, technologies, and progress as a developer.
+- **[Elaria](https://github.com/Mendes0x)** — my Discord bot project, built with Discord.js. It includes community commands, interactive systems, moderation features, and integrations with external services.
+- **[My Portfolio](https://github.com/Mendes0x/My-portfolio)** — my personal portfolio repository, where I showcase my work and development progress.
 
 ### Education
 
-- Programming course — Grau Técnico.
-- Studies in programming logic, HTML, CSS, and Microsoft Access.
+- Programming course at **Grau Técnico**.
+- Coursework in programming logic, HTML, CSS, and Microsoft Access.
 
 ### Contact
 
 - **GitHub:** [@Mendes0x](https://github.com/Mendes0x)
 - **Portfolio:** [My-portfolio](https://github.com/Mendes0x/My-portfolio)
-- **Email:** renegadothedev001@gmail.com
+- **Email:** [renegadothedev001@gmail.com](mailto:renegadothedev001@gmail.com)
 
 ---
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation traversing the contribution graph" />
-</div>
+<p align="center">
+  <i>Building, learning, and improving one project at a time.</i>
+</p>
