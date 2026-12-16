@@ -32,6 +32,14 @@ My main focus is building Discord bots with **Node.js** and **Discord.js**. I al
 
 **Additional tools:** SSH, Termux and Microsoft Access.
 
+## Language statistics
+
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mendes0x&layout=donut&langs_count=8&custom_title=Most%20Used%20Languages&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&hide_border=true&card_width=420" alt="Most used programming languages across public repositories" />
+  </a>
+</p>
+
 ## Projects
 
 - **[Elaria](https://elaria.cc.cd/):** A Discord bot built with Discord.js, featuring community commands, interactive systems, moderation tools, and external service integrations.
