@@ -15,7 +15,7 @@ My main focus is building Discord bots with **Node.js** and **Discord.js**. I al
 ### Programming languages and web
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,html,css&theme=dark&perline=4" alt="JavaScript, Python, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=js,py,php,cpp,html,css&theme=dark&perline=6" alt="JavaScript, Python, PHP, C++, HTML and CSS" />
 </p>
 
 ### Backend and systems
